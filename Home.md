@@ -1,8 +1,8 @@
 Welcome to the hh-hash.github.io wiki!
 
-## What is hh-hash all about
+## What is hh-hash all about?
 
-**This is for my introduction.**
+**This project is for @hh-hash introduction.**
 
 **The purpose of this project** is to 
 - introduce @hh-hash for GitHub. 
